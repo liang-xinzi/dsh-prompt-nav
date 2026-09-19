@@ -3,6 +3,15 @@
   "version": "0.2.0",
   "description": "对话提示词导航：悬浮侧栏列出当前会话全部用户输入，点击平滑滚动定位并高亮；条目复制、Fork 派生新会话、加载更早/全部历史、元数据行（时间/用时/首token/速度/tokens/模型）、导出 Excel、筛选、七彩底色、可调宽高的可拖动悬浮球面板",
   "license": "Apache-2.0",
+  "author": "LIANGXINZI",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liangxinzi/dsh-chat-prompt-nav.git"
+  },
+  "homepage": "https://github.com/liangxinzi/dsh-chat-prompt-nav#readme",
+  "bugs": {
+    "url": "https://github.com/liangxinzi/dsh-chat-prompt-nav/issues"
+  },
   "keywords": [
     "dsh",
     "dsh-plugin",

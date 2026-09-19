@@ -5,6 +5,23 @@
 一个可折叠、可拖动的悬浮面板，按顺序列出**当前会话里你输入过的全部提示词**；
 点击任意条目，聊天区平滑滚动定位到对应消息并闪烁高亮。
 
+> 零 npm 依赖 · 无构建链 · `lib/` 即源码 · 纯 DOM 实现（不依赖 React）
+
+## 安装
+
+```bash
+# 方式一：官方 CLI（推荐）
+dsh plugin --profile web add dsh-chat-prompt-nav
+
+# 方式二：插件市场
+# DSH Web → 设置 → 插件，搜索 dsh-chat-prompt-nav 一键安装
+
+# 方式三：npm
+npm i dsh-chat-prompt-nav
+```
+
+装完**重启 `dsh web`**（或刷新页面）即可在会话右下角看到悬浮球。
+
 ## 功能
 
 ### 导航
