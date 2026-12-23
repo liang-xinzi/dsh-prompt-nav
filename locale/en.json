@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Chat prompt navigator",
-    "description": "悬浮在会话上的提示词导航面板：按顺序列出当前会话的全部用户输入（含插话），点击平滑滚动并高亮定位；每条提示词带元数据行（时间、用时、首 token、速度、tokens、模型），支持复制、Fork 派生新会话、加载更早或全部历史、关键词筛选和导出 Excel；面板可拖动、可收起为悬浮球、可调宽高。"
+    "description": "A floating panel that lists every prompt you have sent in the current session, in order. Click any entry to smooth-scroll the chat to that message and highlight it. Each entry shows a metadata line (time, duration, time to first token, speed, tokens, model) and supports copying the prompt, forking a new session from that point, loading earlier or the full message history, keyword filtering, and exporting the list to Excel. The panel is draggable, collapses to a floating ball, and its width and height are adjustable."
   }
 }
