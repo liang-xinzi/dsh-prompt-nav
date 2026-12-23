@@ -9,20 +9,24 @@
 
 ## 安装
 
+**插件市场**：DSH Web → 设置 → 插件 → 发现，搜索 `dsh-prompt-nav`，点「安装」。
+
+**命令行**（任选其一）：
+
 ```bash
-# 方式一：插件市场
-# DSH Web → 设置 → 插件 → 发现，搜索 dsh-prompt-nav 一键安装
+# 从 GitHub 源码安装（需要本机能访问 github.com）
+dsh plugin --profile web add github:liang-xinzi/dsh-prompt-nav
 
-# 方式二：官方 CLI
-dsh plugin --profile web add dsh-prompt-nav
-
-# 方式三：npm
-npm i dsh-prompt-nav
+# 从 Release 预构建包安装（市场卡片走的就是这个）
+dsh plugin --profile web add https://github.com/liang-xinzi/dsh-prompt-nav/releases/download/v0.2.0/dsh-prompt-nav.tgz
 ```
 
 装完**重启 `dsh web`**（或刷新页面）即可在会话右下角看到悬浮球。
 
 需要 DSH `0.3.0-rc.2` 及以上。
+
+> 还没有发布到 npm，`dsh plugin add dsh-prompt-nav` 这条短命令暂时不可用；
+> 市场卡片和上面的命令都能装。
 
 ## 功能
 
@@ -30,8 +34,6 @@ npm i dsh-prompt-nav
 - 提示词列表：编号 + 双行摘要（悬停显示全文），含用户插话（steering，带 ⚡ 标记）
 - 点击定位：平滑滚动 + 描边闪烁 1.8s；滚动跟随（阅读位置自动高亮，带 1.2s 跳转锁定防错位）
 - 顶部筛选框：按关键词过滤，计数 `x/y 条`
-- 回到底部（↓，头部/底部各一个）/ 收起为圆形悬浮球（位置与状态持久化）
-
 ### 元数据
 - 每条提示词下方一行：`时间 · 用时 · 首 token · 速度 tok/s · tokens · 模型 · 状态`
 - 数据双源：turn-tail 渲染文本解析（与 App 显示天然一致）+ host 事件流按归一化文本键补充（模型/tokens，带图消息也不漏）
