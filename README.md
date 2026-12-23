@@ -1,4 +1,4 @@
-# dsh-chat-prompt-nav
+# dsh-prompt-nav
 
 对话提示词导航 —— DeepSeek Harness (DSH) Web GUI 插件。
 
@@ -11,13 +11,13 @@
 
 ```bash
 # 方式一：插件市场
-# DSH Web → 设置 → 插件 → 发现，搜索 dsh-chat-prompt-nav 一键安装
+# DSH Web → 设置 → 插件 → 发现，搜索 dsh-prompt-nav 一键安装
 
 # 方式二：官方 CLI
-dsh plugin --profile web add dsh-chat-prompt-nav
+dsh plugin --profile web add dsh-prompt-nav
 
 # 方式三：npm
-npm i dsh-chat-prompt-nav
+npm i dsh-prompt-nav
 ```
 
 装完**重启 `dsh web`**（或刷新页面）即可在会话右下角看到悬浮球。
@@ -72,10 +72,10 @@ npm i dsh-chat-prompt-nav
 ```bash
 # 已通过 dev_install_package 持久装配（profile dependencies + bundles + junction），
 # 重启后自动生效。改动 lib/ 后热重载：
-dev_reload_package { "packageName": "dsh-chat-prompt-nav" }
+dev_reload_package { "packageName": "dsh-prompt-nav" }
 
 # 卸载
-dev_uninject_plugin { "match": "dsh-chat-prompt-nav" }
+dev_uninject_plugin { "match": "dsh-prompt-nav" }
 ```
 
 ## License

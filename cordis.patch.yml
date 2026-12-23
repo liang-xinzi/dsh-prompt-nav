@@ -1,7 +1,7 @@
-# dsh-chat-prompt-nav bundle patch: inserts its plugin row into the web plugin roster.
+# dsh-prompt-nav bundle patch: inserts its plugin row into the web plugin roster.
 # The bundle is the official dsh plugin shape — the single row mounts BOTH halves:
 # the host side (lib/index.js, loader-entry placeholder) and the browser side
 # (lib/client.js, served via dsh.client under the web profile).
 - insert:
-    - id: dsh-chat-prompt-nav
-      name: 'dsh-chat-prompt-nav'
+    - id: dsh-prompt-nav
+      name: 'dsh-prompt-nav'
