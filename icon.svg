@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none" role="img" aria-label="Chat prompt navigator">
+  <!-- 一条竖直的轨道：代表会话按时间向下流动的提示词序列 -->
+  <rect x="6" y="5" width="1.8" height="26" rx="0.9" fill="#6B7A90"/>
+  <!-- 轨道上的三个节点，自上而下对应会话里的三条用户输入 -->
+  <circle cx="6.9" cy="9.5" r="2.6" fill="#4C7DFF"/>
+  <circle cx="6.9" cy="18" r="2.2" fill="#8BA7E8"/>
+  <circle cx="6.9" cy="26.5" r="2.2" fill="#8BA7E8"/>
+  <!-- 每行提示词：一条圆角横杠，长短不同表示内容长度不等 -->
+  <rect x="12" y="7.8" width="17" height="3.4" rx="1.7" fill="#4C7DFF"/>
+  <rect x="12" y="16.3" width="12" height="3.4" rx="1.7" fill="#8BA7E8"/>
+  <rect x="12" y="24.8" width="15" height="3.4" rx="1.7" fill="#8BA7E8"/>
+</svg>

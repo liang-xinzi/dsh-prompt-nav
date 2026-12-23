@@ -10,17 +10,19 @@
 ## 安装
 
 ```bash
-# 方式一：官方 CLI（推荐）
-dsh plugin --profile web add dsh-chat-prompt-nav
+# 方式一：插件市场
+# DSH Web → 设置 → 插件 → 发现，搜索 dsh-chat-prompt-nav 一键安装
 
-# 方式二：插件市场
-# DSH Web → 设置 → 插件，搜索 dsh-chat-prompt-nav 一键安装
+# 方式二：官方 CLI
+dsh plugin --profile web add dsh-chat-prompt-nav
 
 # 方式三：npm
 npm i dsh-chat-prompt-nav
 ```
 
 装完**重启 `dsh web`**（或刷新页面）即可在会话右下角看到悬浮球。
+
+需要 DSH `0.3.0-rc.2` 及以上。
 
 ## 功能
 
@@ -65,13 +67,7 @@ npm i dsh-chat-prompt-nav
   host API 按 `sid`（sessions 服务当前会话）+ 归一化文本指纹双保险锁定会话
 - Fork / 会话切换基于 harness 客户端 `sessions` 服务（`sessions.fork` / `sessions.open`）
 
-## 安装
-
-**插件市场**：DSH Web 设置 → 插件，搜索 `dsh-chat-prompt-nav` 一键安装。
-
-**npm**：`npm i dsh-chat-prompt-nav`（或在插件管理器里填包名）。
-
-**本地开发**：
+## 本地开发
 
 ```bash
 # 已通过 dev_install_package 持久装配（profile dependencies + bundles + junction），
