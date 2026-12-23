@@ -6,11 +6,11 @@
   "author": "LIANGXINZI",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/liang-xinzi/dsh-chat-prompt-nav.git"
+    "url": "git+https://github.com/liang-xinzi/dsh-prompt-nav.git"
   },
-  "homepage": "https://github.com/liang-xinzi/dsh-chat-prompt-nav#readme",
+  "homepage": "https://github.com/liang-xinzi/dsh-prompt-nav#readme",
   "bugs": {
-    "url": "https://github.com/liang-xinzi/dsh-chat-prompt-nav/issues"
+    "url": "https://github.com/liang-xinzi/dsh-prompt-nav/issues"
   },
   "keywords": [
     "dsh",
